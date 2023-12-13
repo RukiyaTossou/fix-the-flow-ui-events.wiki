@@ -18,7 +18,10 @@ let development = document.querySelector("a:nth-of-type(4)");
 let sprint5 = document.querySelector("a:nth-of-type(5)");
 let fix = document.querySelector("a:nth-of-type(6)");
 
+```
 
+Hier heb ik al mijn Event listeners bij elekaar gezet. 
+```
 
 frontend.addEventListener('click', colorChange)
 design.addEventListener('mouseover', colorChange2)
@@ -26,7 +29,10 @@ and.addEventListener('dblclick', colorChange3)
 development.addEventListener('keydown', keydown)
 sprint5.addEventListener('wheel', onMouse)
 
+```
+De functies heb ik ook allemaal bij elkaar gezet. 
 
+```
 function colorChange() {
   frontend.classList.toggle('frontend-color')
 }
@@ -49,11 +55,4 @@ function keydown() {
 function onMouse(){
   sprint5.classList.toggle('sprint5')
 }
-
-
-
-
-
-
-
 ```
