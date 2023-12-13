@@ -1,3 +1,9 @@
+## schetsen
+
+Ik heb op op papier een aantal schetsen gemaakt,  uiteindelijk heb ik op figma nog wat gemaakt om het duidelijker te maken. 
+
+## code
+
 Dit is mijn javascript code 
 ```
 let interaction = document.querySelector('a:nth-of-type(12)')
