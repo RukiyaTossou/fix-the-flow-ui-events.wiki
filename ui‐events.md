@@ -2,7 +2,8 @@
 
 Ik heb op op papier een aantal schetsen gemaakt,  uiteindelijk heb ik op figma nog wat gemaakt om het duidelijker te maken. 
 ![image](https://github.com/RukiyaTossou/fix-the-flow-ui-events/assets/114156045/4206bba4-f678-4d46-8ff7-4c8df01c9dc5)
-![Uploading image.png…]()
+![image](https://github.com/RukiyaTossou/fix-the-flow-ui-events/assets/114156045/cf8654fd-ffa0-450c-82b6-1af81410362c)
+
 
 
 ## code
